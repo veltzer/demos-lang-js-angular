@@ -5,9 +5,9 @@
 version = 1
 
 [binary.biome]
-url = "https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.9/biome-linux-x64"
-sha256 = "5409e32eb17b47e0d1d9bbf213b749eba1f9c35d8b18fbd2ee55971157918a57"
-executable_sha256 = "5409e32eb17b47e0d1d9bbf213b749eba1f9c35d8b18fbd2ee55971157918a57"
+url = "https://github.com/biomejs/biome/releases/download/@biomejs/biome@2.6.10/biome-linux-x64"
+sha256 = "9a81ccc455f1705939cd3220f8b5bc77cd726e2ab81cb7e9e60ecf1b1421bfc6"
+executable_sha256 = "9a81ccc455f1705939cd3220f8b5bc77cd726e2ab81cb7e9e60ecf1b1421bfc6"
 
 [binary.oxlint]
 url = "https://github.com/oxc-project/oxc/releases/download/oxlint_v1.86.0/oxlint-x86_64-unknown-linux-gnu.tar.gz"
